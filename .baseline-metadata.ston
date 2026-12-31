@@ -1,6 +1,6 @@
 {
 	"repositories" : {
-		"github://feenkcom/gtoolkit-world/src" : "v0.7.576",
+		"github://feenkcom/gtoolkit-world/src" : "v0.7.577",
 		"github://feenkcom/gt4lsp/src" : "v0.7.329"
 	}
 }
